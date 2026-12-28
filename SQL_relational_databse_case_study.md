@@ -70,10 +70,6 @@ Identifies products without matching sales records while retaining all products 
   <img src="./Inventory Mgt.png" alt="SQL JOIN Queries Screenshot" width="90%" />
 </p>
 
-### b. Queries Bearing the Insights
-
-[View or download Inventory_Mgt_Joins](./Inventory Mgt.png)
-
 ## 4. What Changed
 
 The implementation transformed separate, disconnected datasets into a structured relational database where information can be accessed and analysed across interconnected business activities.
