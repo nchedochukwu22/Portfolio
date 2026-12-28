@@ -25,7 +25,7 @@ This approach introduced referential integrity, helping to prevent invalid refer
 ### a. Database Diagram (Inventory Management)
 
 <p align="center">
-  <img src="./Inventory%20Managent.png" alt="Supermarket Inventory Management Database Diagram" width="90%" />
+  <img src="./Inventory Management.png" alt="Supermarket Inventory Management Database Diagram" width="90%" />
 </p>
 
 ### b. Inventory Video (Database Diagram, Constraints, Primary & Foreign Keys)
