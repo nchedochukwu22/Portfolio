@@ -28,7 +28,7 @@ This approach introduced referential integrity, helping to prevent invalid refer
   <img src="./Inventory Management.png" alt="Supermarket Inventory Management Database Diagram" width="90%" />
 </p>
 
-### b. Inventory Video (Database Diagram, Constraints, Primary & Foreign Keys)
+### b. Inventory Video (The Database Diagram, Constraints, Primary & Foreign Keys)
 
 [▶ Watch Inventory Database Walkthrough Video](https://drive.google.com/file/d/1_uXAVHQS2VP8awjjkX15xcQVME8riQIX/view?usp=sharing)
 
@@ -37,34 +37,27 @@ This approach introduced referential integrity, helping to prevent invalid refer
 To demonstrate and utilise the relationships established in the database, I implemented the following SQL JOIN operations:
 
 1. Products and Suppliers – INNER JOIN
-
 Connects product records to their preferred suppliers, making it possible to identify who supplies each product, their location and expected delivery lead time. This supports supplier analysis and replenishment planning.
 
 2. Sales and Products – INNER JOIN
-
 Combines sales transactions with product information to examine sales quantities ordered and delivery status. This supports purchasing analysis and supplier monitoring.
 
 3. Products and Stock Adjustments – INNER JOIN
-
 Connects products to their stock adjustment records, making it possible to investigate inventory increases, decreases and the reasons behind stock corrections.
 
 4. Products and Opening Inventory – INNER JOIN
-
 Combines product details with opening inventory records to establish the initial stock position of each product suppliers, quantities ordered and delivery status. This supports purchasing analysis and supplier monitoring.
 
 5. Products and Stock Adjustments – INNER JOIN
-
 Connects products to their stock adjustment records, making it possible to investigate inventory increases, decreases and the reasons behind stock corrections.
 
 6. Products and Opening Inventory – INNER JOIN
-
 Combines product details with opening inventory records to establish the initial stock position of each product at the beginning of the reporting period.
 
 7. Products and Sales – LEFT JOIN
-
 Identifies products without matching sales records while retaining all products in the result. This helps highlight products with no recorded sales for further investigation.
 
-### a. Screenshot of the Queries (Inventory Management)
+### a. The Queries/ Business Insights
 
 <p align="center">
   <img src="./Inventory Mgt.png" alt="SQL JOIN Queries Screenshot" width="90%" />
