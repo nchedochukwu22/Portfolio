@@ -30,7 +30,7 @@ This approach introduced referential integrity, helping to prevent invalid refer
 
 ### b. Inventory Video (Database Diagram, Constraints, Primary & Foreign Keys)
 
-[▶ Watch Inventory Database Walkthrough Video](https://drive.google.com/file/d/1_uXAVHQ52VP8awjjkX15xCQVME8riOIX/view?usp=sharing)
+[▶ Watch Inventory Database Walkthrough Video](https://drive.google.com/file/d/1_uXAVHQS2VP8awjjkX15xcQVME8riQIX/view?usp=sharing)
 
 [Open or download Inventory Video](https://drive.google.com/file/d/1_uXAVHQS2VP8awjjkX15xcQVME8riQIX/view?usp=sharing)
 
