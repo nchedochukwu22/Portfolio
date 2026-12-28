@@ -64,7 +64,6 @@ Identifies products without matching sales records while retaining all products 
 </p>
 
 ## 4. What Changed
-
 The implementation transformed separate, disconnected datasets into a structured relational database where information can be accessed and analysed across interconnected business activities.
 
 It established a consistent data foundation for:
