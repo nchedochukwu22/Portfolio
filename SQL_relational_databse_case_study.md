@@ -71,12 +71,12 @@ Identifies products without matching sales records while retaining all products 
 ### a. Screenshot of the Queries (Inventory Management)
 
 <p align="center">
-  <img src="./Inventory%20Mgt.png" alt="SQL JOIN Queries Screenshot" width="90%" />
+  <img src="./Inventory Mgt.png" alt="SQL JOIN Queries Screenshot" width="90%" />
 </p>
 
 ### b. Queries Bearing the Insights
 
-[View or download Inventory_Mgt_Joins](./Inventory_Mgt_Joins)
+[View or download Inventory_Mgt_Joins](./Inventory Mgt.png)
 
 ## 4. What Changed
 
