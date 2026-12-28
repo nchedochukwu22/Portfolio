@@ -490,33 +490,7 @@
           <div class="project-category">SQL Server (SSMS), Relational Database Design</div>
           <h3>Supermarket Relational Inventory Database</h3>
 
-          <div class="project-category" style="margin-top: 12px; margin-bottom: 6px;">Problem Statement</div>
-          <p>
-            Every day, a supermarket must answer basic but critical questions: What is on our shelves? What is selling? What should we reorder, how much, and from whom?
-          </p>
-          <p>
-            The information needed to answer them is generated when goods are bought from suppliers, when customers make purchases and when stock is adjusted for reasons such as damage, expiry or counting errors. However, when these records are kept separately, they do not give management a single, reliable picture of the business. A sales record may show that a product is selling quickly without showing how much remains or who supplies it. Similarly, a stock shortfall may be noticed without a clear way to tell whether it resulted from sales, damage, loss or a recording error.
-          </p>
-          <p>
-            This gap has practical consequences. Popular items may run out, leading to lost sales and disappointed customers, while slow-moving goods may be overstocked, tying up money and increasing the risk of expiry and waste. Staff may also spend valuable time comparing records by hand, only to produce reports that are late or inconsistent.
-          </p>
-          <p>
-            The supermarket therefore needs a connected inventory system that links suppliers, products, purchases, sales and stock adjustments. This would allow management to trace the movement of each product from supplier to shelf to customer, and to make timely, well-informed decisions on purchasing and replenishment.
-          </p>
-
-          <div class="project-category" style="margin-top: 12px; margin-bottom: 6px;">What I Built</div>
-          <p>
-            To address this challenge, I designed and implemented a relational database using Microsoft SQL Server.
-          </p>
-          <p>
-            Rather than treating each business activity as an isolated dataset, I structured the information into eight related tables: Products, Suppliers, Opening Inventory, Sales, Purchases, Stock Adjustments, Stockout Events and Year-End Inventory.
-          </p>
-          <p>
-            I established relationships between the tables using Primary Keys (PK) and Foreign Keys (FK), ensuring that records belonging to the same business entities could be connected accurately.
-          </p>
-          <p>
-            This approach introduced referential integrity, helping to prevent invalid references between related records and establishing a structured foundation for querying, reporting and inventory analysis.
-          </p>
+          <p>Builtan end-to-end relational inventory database in SQL Server (SSMS) to solve a costly supermarket blind spot: Fragmented records that hide stockouts, overstocking, and unrecorded losses. Designed with strict primary/foreign keys, constraints, and SQL JOINS to turn scattered spreadsheets into one auditable source of truth.
 
           <div class="tag-row">
             <span class="tag">SQL Server (SSMS)</span>
