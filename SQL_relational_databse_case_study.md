@@ -30,11 +30,9 @@ This approach introduced referential integrity, helping to prevent invalid refer
 
 ### b. Inventory Video (Database Diagram, Constraints, Primary & Foreign Keys)
 
-<p align="center">
-  <video src="https://raw.githubusercontent.com/Nchedochukwuanastaia22/Nchedochukwuanastaia22/main/Inventory_Database_Project.mp4" controls width="90%"></video>
-</p>
+[▶ Watch Inventory Database Walkthrough Video](https://drive.google.com/file/d/1_uXAVHQ52VP8awjjkX15xCQVME8riOIX/view?usp=sharing)
 
-[Open or download Inventory Video](./https://drive.google.com/file/d/1_uXAVHQS2VP8awjjkX15xcQVME8riQIX/view?usp=sharing)
+[Open or download Inventory Video](https://drive.google.com/file/d/1_uXAVHQS2VP8awjjkX15xcQVME8riQIX/view?usp=sharing)
 
 ## 3. SQL JOIN Operations and Their Business Applications
 
