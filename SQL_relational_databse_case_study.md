@@ -32,8 +32,6 @@ This approach introduced referential integrity, helping to prevent invalid refer
 
 [▶ Watch Inventory Database Walkthrough Video](https://drive.google.com/file/d/1_uXAVHQS2VP8awjjkX15xcQVME8riQIX/view?usp=sharing)
 
-[Open or download Inventory Video](https://drive.google.com/file/d/1_uXAVHQS2VP8awjjkX15xcQVME8riQIX/view?usp=sharing)
-
 ## 3. SQL JOIN Operations and Their Business Applications
 
 To demonstrate and utilise the relationships established in the database, I implemented the following SQL JOIN operations:
