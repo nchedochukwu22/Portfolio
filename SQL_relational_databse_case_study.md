@@ -25,16 +25,16 @@ This approach introduced referential integrity, helping to prevent invalid refer
 ### a. Database Diagram (Inventory Management)
 
 <p align="center">
-  <img src="./supermarket_erd.png" alt="Supermarket Inventory Management Database Diagram" width="90%" />
+  <img src="./Inventory%20Managent.png" alt="Supermarket Inventory Management Database Diagram" width="90%" />
 </p>
 
 ### b. Inventory Video (Database Diagram, Constraints, Primary & Foreign Keys)
 
 <p align="center">
-  <video src="https://raw.githubusercontent.com/Nchedochukwuanastaia22/Nchedochukwuanastaia22/main/InventoryVideo.mp4" controls width="90%"></video>
+  <video src="https://raw.githubusercontent.com/Nchedochukwuanastaia22/Nchedochukwuanastaia22/main/Inventory_Database_Project.mp4" controls width="90%"></video>
 </p>
 
-[Open or download Inventory Video](./InventoryVideo.mp4)
+[Open or download Inventory Video](./Inventory_Database_Project.mp4)
 
 ## 3. SQL JOIN Operations and Their Business Applications
 
@@ -71,8 +71,12 @@ Identifies products without matching sales records while retaining all products 
 ### a. Screenshot of the Queries (Inventory Management)
 
 <p align="center">
-  <img src="./InventoryJoins.png" alt="SQL JOIN Queries Screenshot" width="90%" />
+  <img src="./Inventory%20Mgt.png" alt="SQL JOIN Queries Screenshot" width="90%" />
 </p>
+
+### b. Queries Bearing the Insights
+
+[View or download Inventory_Mgt_Joins](./Inventory_Mgt_Joins)
 
 ## 4. What Changed
 
@@ -89,3 +93,5 @@ It established a consistent data foundation for:
 Most importantly, the database provides the foundation for the next phase of the project: developing an inventory intelligence and stock replenishment system that helps management determine what to reorder, when to reorder and how much to purchase.
 
 [← Back to Portfolio](./README.md)
+
+
